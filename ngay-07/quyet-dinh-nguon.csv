@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Không có ô đồng ý riêng. Điều khoản chỉ ghi chung ""cải thiện dịch vụ"", không nói tới huấn luyện mô hình, nên không coi là đồng ý cho mục đích này (Luật 91/2025 Điều 9).",,"Nhãn do nhân viên CaseCo gán nên về chất lượng thì dùng được. Muốn dùng phải xin đồng ý lại từng ứng viên."
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng, không bật sẵn, nói rõ ""kể cả huấn luyện mô hình"". Nhãn do nhân viên tuyển dụng CaseCo gán theo tiêu chí của CaseCo.",phan_doi_huan_luyen=co,"Ô đồng ý ghi ""hồ sơ đã ẩn tên"" nên phải bỏ ho_ten trước khi huấn luyện. Lọc lại hồ sơ phản đối trước mỗi lần huấn luyện."
+S2_MOI_GIOI,LOAI,"Dữ liệu mua, mục đích ban đầu không rõ, không có bằng chứng ứng viên đồng ý. Nhãn do công ty môi giới tự gán.",,"Báo Pháp chế: CaseCo đang giữ 120 triệu đồng dữ liệu cá nhân mua về mà không có cơ sở pháp lý. Hóa đơn ở phòng Mua hàng."
+S3_DOI_TAC,LOAI,"Hợp đồng sáp nhập ghi ""dữ liệu phục vụ vận hành"", không có đồng ý cho huấn luyện. Nhãn là quyết định tuyển của hãng cũ theo tiêu chí khác CaseCo.",,"Đây là tài xế đang làm việc chứ không phải ứng viên, nên cũng không cùng loại hồ sơ với S1."
