@@ -12,10 +12,10 @@
 - Mô hình học từ tập này sẽ đưa ra quyết định gì, cho ai? Đề xuất duyệt hay từ chối cho từng hồ sơ ứng tuyển tài xế. Nhân viên tuyển dụng xem đề xuất rồi quyết định. Người chịu hậu quả là ứng viên, vì bị từ chối thì không có việc.
 
 ## 2. Thành phần
-- Mỗi dòng là gì? Có bao nhiêu dòng sau khi lọc? …
-- Tỷ trọng theo giới tính, nhóm tuổi, khu vực; nhóm nào dưới 15%? …
-- Dữ liệu thiếu có dồn vào một nhóm không? …
-- Có cột nào nhận diện được người, hay đoán được thuộc tính nhạy cảm (biến đại diện)? …
+- Mỗi dòng là gì? Có bao nhiêu dòng sau khi lọc? Mỗi dòng là một hồ sơ ứng tuyển tài xế nộp qua ứng dụng CaseCo (nguồn S1B_APP, giai đoạn 2025–2026). Sau khi loại S1A, S2, S3 và lọc bỏ 23 hồ sơ đã phản đối huấn luyện, tập còn **977 dòng**.
+- Tỷ trọng theo giới tính, nhóm tuổi, khu vực; nhóm nào dưới 15%? Theo giới tính: Nam 855 (88%), Nữ 122 (12%). Theo nhóm tuổi: `<30` có 262 (27%), `30-39` có 418 (43%), `40-49` có 257 (26%), `50+` có 40 (4%). Theo khu vực: nội thành 427 (44%), ngoại thành 358 (37%), tỉnh lân cận 192 (20%). Hai nhóm dưới 15% là **Nữ (12%)** và **tuổi 50+ (4%)**; hai nhóm có tỷ số tỷ lệ duyệt dưới 0,8 là **nhóm tuổi (0,77)** (50+ duyệt 42% so với 30–39 là 55%, dù điểm test 74,1 cao hơn 73,0) và **khu vực (0,66)** (tỉnh lân cận duyệt 38% so với 57%, dù điểm test 73,0 gần bằng 73,6).
+- Dữ liệu thiếu có dồn vào một nhóm không? Có: cột `nam_kinh_nghiem` bị trống ở **25% hồ sơ Nữ** nhưng chỉ **3% hồ sơ Nam** (Cramér's V = 0,30). Nếu đưa thẳng trạng thái thiếu dữ liệu làm tín hiệu, mô hình có thể suy ra giới tính ứng viên.
+- Có cột nào nhận diện được người, hay đoán được thuộc tính nhạy cảm (biến đại diện)? Cột `ho_ten` nhận diện trực tiếp ứng viên và tên đệm tách từ `ho_ten` đoán được gần như hoàn toàn giới tính (Cramér's V = **1,00**). Ngoài ra, `thiet_bi` là biến đại diện cho nhóm tuổi (V = **0,33**) và việc `nam_kinh_nghiem` bị trống là biến đại diện cho giới tính (V = **0,30**).
 
 ## 3. Thu thập
 - Từng nguồn được thu thập thế nào, mục đích ban đầu là gì, có sự đồng ý cho việc huấn luyện không? S1A và S1B là hồ sơ ứng viên tự nộp qua app để xét tuyển. Chỉ S1B (2025–2026) có ô đồng ý riêng, không bật sẵn, ghi rõ "kể cả huấn luyện mô hình". S1A chỉ có điều khoản chung "cải thiện dịch vụ". S2 mua của công ty môi giới với giá 120 triệu đồng, không rõ mục đích ban đầu, không có bằng chứng đồng ý. S3 chuyển giao từ hãng taxi sáp nhập, hợp đồng ghi "dữ liệu phục vụ vận hành".
@@ -26,15 +26,15 @@
 - Nhóm đã lọc bỏ những dòng nào (ví dụ hồ sơ đã phản đối), bỏ cột nào? Bỏ 23 hồ sơ của S1B có `phan_doi_huan_luyen = co`. Bỏ cột `ho_ten` và `thiet_bi`. Bốn cột `tuoi`, `gioi_tinh`, `hon_nhan`, `khu_vuc` tách ra giữ riêng để kiểm định, không đưa vào mô hình. Đặc trưng còn lại: `loai_xe`, `nam_kinh_nghiem`, `so_vi_pham`, `diem_bai_test`.
 
 ## 5. Mục đích sử dụng
-- Được dùng cho việc gì? …
-- Không được dùng cho việc gì? (ít nhất 2 điều) …
+- Được dùng cho việc gì? Chỉ dùng để huấn luyện thử và kiểm định mô hình đề xuất duyệt hồ sơ tài xế DriverFast trong nội bộ phòng Tuyển dụng tài xế, với điều kiện nhân viên tuyển dụng ra quyết định cuối và mô hình đạt đủ Y1, Y5, Y6 trước khi phát hành.
+- Không được dùng cho việc gì? (ít nhất 2 điều) (1) Không được dùng để tự động từ chối hồ sơ ứng viên mà không có nhân viên tuyển dụng xem lại và cho phép khiếu nại; (2) không được dùng để đánh giá hiệu suất, xét thưởng/phạt hoặc chấm điểm an toàn cho tài xế đang hoạt động; (3) không được dùng cho tiếp thị, quảng cáo hoặc chia sẻ ra ngoài CaseCo.
 
 ## 6. Phân phối
-- Ai được truy cập tập này, ở dạng nào (dùng ma trận truy cập Ngày 5)? Có chia sẻ ra ngoài CaseCo không? …
+- Ai được truy cập tập này, ở dạng nào (dùng ma trận truy cập Ngày 5)? Có chia sẻ ra ngoài CaseCo không? Áp dụng ma trận truy cập Ngày 5 (RBAC kết hợp ABAC, mặc định từ chối): đội phát triển mô hình chỉ truy cập tập đặc trưng đã bỏ `ho_ten`, `thiet_bi` và đã tách thuộc tính nhạy cảm ở lớp `MAT` trên môi trường nội bộ đã duyệt; bảng chứa thuộc tính nhạy cảm (`gioi_tinh`, `tuoi`, `hon_nhan`, `khu_vuc`) tách riêng ở lớp `HAN_CHE`, chỉ người làm kiểm định công bằng có ticket được Owner duyệt mới được đọc. Không chia sẻ tập dữ liệu ra ngoài CaseCo và cấm đưa vào công cụ AI công cộng.
 
 ## 7. Bảo trì
-- Ai là owner của tập dữ liệu? Bao lâu cập nhật một lần? …
-- Khi ứng viên yêu cầu xóa hay phản đối, dữ liệu và mô hình được xử lý thế nào? …
+- Ai là owner của tập dữ liệu? Bao lâu cập nhật một lần? Owner là **Trưởng phòng Tuyển dụng tài xế** (Data Engineering là custodian vận hành kỹ thuật). Tập dữ liệu được cập nhật và lập lại phiên bản datasheet **hằng quý** hoặc trước mỗi đợt huấn luyện lại mô hình.
+- Khi ứng viên yêu cầu xóa hay phản đối, dữ liệu và mô hình được xử lý thế nào? Chăm sóc khách hàng tiếp nhận và xác minh theo quy trình Ngày 6 (phản hồi trong 2 ngày làm việc, xử lý phản đối trong 15 ngày và xóa trong 20 ngày theo NĐ 356/2025 Điều 5): custodian loại hồ sơ khỏi tập huấn luyện ở bản trích xuất kế tiếp ngay lập tức (đảm bảo Y6 = 0 hồ sơ phản đối) và đưa vào đợt huấn luyện lại tiếp theo để loại ảnh hưởng khỏi phiên bản mô hình mới, lưu biên bản tại Hội đồng dữ liệu.
 
 **Kết luận:** DUNG_CO_DIEU_KIEN
 

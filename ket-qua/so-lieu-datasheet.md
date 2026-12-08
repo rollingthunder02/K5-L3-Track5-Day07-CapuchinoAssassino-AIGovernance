@@ -68,4 +68,4 @@ Cramér's V giữa cột và thuộc tính nhạy cảm: 0 là không liên quan
 
 ## Quyết định thuộc tính của nhóm
 
-KHOA: 0 · NHAN: 0 · DAC_TRUNG: 0 · KIEM_DINH: 0 · BO: 0
+KHOA: 1 · NHAN: 1 · DAC_TRUNG: 4 · KIEM_DINH: 4 · BO: 5
