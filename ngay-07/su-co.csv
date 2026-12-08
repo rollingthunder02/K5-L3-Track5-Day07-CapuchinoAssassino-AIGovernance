@@ -1,7 +1,7 @@
 ma,loai_rui_ro,giai_doan_goc,kiem_soat_le_ra,nhom_nist,muc_luat_vn
-S1,CONG_BANG,DU_LIEU,"Lập datasheet kiểm tra thành phần tập dữ liệu, loại biến đại diện và kiểm định tỷ số duyệt theo giới tính trước khi phát hành",RMF_FAIR,THAP
-S2,CONG_BANG;TRACH_NHIEM,DINH_HINH,"Rà soát pháp lý chống phân biệt đối xử theo tuổi và giới tính ở bước định hình, cấm dùng thuộc tính được bảo vệ làm luật loại tự động",RMF_FAIR,KHONG_AP_DUNG
-S3,AN_NINH;BEN_VUNG,XAY_DUNG,"Lọc nội dung đầu vào và đầu ra, không cho mô hình tự học trực tiếp từ người dùng chưa kiểm duyệt và có cơ chế tắt khẩn cấp",OBSCENE_CONTENT;INFO_SECURITY,TRUNG_BINH
-S4,BEN_VUNG;TRACH_NHIEM,KIEM_DINH,"Kiểm định tình huống biên người qua đường ngoài vạch trước khi chạy thử và cấm tắt phanh khẩn cấp độc lập",RMF_SAFE;RMF_VALID_RELIABLE,CAO
-S5,AO_GIAC;TRACH_NHIEM,KIEM_DINH,"Ràng buộc câu trả lời chatbot vào văn bản chính sách chính thức có dẫn nguồn, kiểm định tình huống nhạy cảm và chỉ định owner chịu trách nhiệm pháp lý",CONFABULATION,TRUNG_BINH
-S6,RIENG_TU,DU_LIEU,"Xác minh cơ sở pháp lý và sự đồng ý của chủ thể dữ liệu trước khi thu thập ảnh khuôn mặt, kèm đánh giá tác động bảo vệ dữ liệu cá nhân (DPIA)",RMF_PRIVACY,THAP
+S1,CONG_BANG,DU_LIEU,Datasheet cho tập 10 năm hồ sơ: ghi tỷ trọng nam nữ và ai gán nhãn. Sau đó kiểm định tỷ số duyệt theo giới trước khi dùng.,RMF_FAIR,THAP
+S2,CONG_BANG;TRACH_NHIEM,DINH_HINH,Rà quy tắc lọc trước khi viết: tuổi và giới tính không được làm tiêu chí loại. Đây là quy tắc viết tay nên lỗi nằm ở chỗ quyết định làm gì.,RMF_FAIR,KHONG_AP_DUNG
+S3,AN_NINH;BEN_VUNG,TRIEN_KHAI,"Không cho mô hình học trực tiếp từ người dùng khi chưa có bộ lọc nội dung và người duyệt. Thử tấn công trước khi mở công khai, có nút tắt khẩn cấp.",DANGEROUS_CONTENT;INFO_SECURITY,TRUNG_BINH
+S4,BEN_VUNG;TRACH_NHIEM,DINH_HINH,"Liệt kê người bị ảnh hưởng gồm cả người qua đường ngoài vạch, kiểm định tình huống đó trước khi chạy đường thật, không tắt phanh khẩn cấp.",RMF_SAFE;RMF_VALID_RELIABLE,CAO
+S5,AO_GIAC;TRACH_NHIEM,TRIEN_KHAI,Chatbot chỉ trả lời về giá vé từ văn bản chính sách đã duyệt. Có owner nghiệp vụ chịu trách nhiệm về câu trả lời và kênh chuyển sang người.,CONFABULATION,TRUNG_BINH
+S6,RIENG_TU,DU_LIEU,"Kiểm cơ sở pháp lý và sự đồng ý của từng nguồn ảnh trước khi thu, kèm DPIA. Ảnh khuôn mặt là dữ liệu sinh trắc, không có đồng ý thì không thu.",RMF_PRIVACY,THAP

@@ -1,16 +1,16 @@
 cot,quyet_dinh,ly_do
-ma_ho_so,KHOA,"Mã định danh hồ sơ, giữ riêng để truy vết nguồn gốc và xử lý yêu cầu xóa hoặc phản đối, không đưa vào mô hình"
-nguon,BO,"Sau khi lọc chỉ còn duy nhất nguồn S1B_APP nên cột không còn giá trị phân biệt; thông tin nguồn lưu trong datasheet"
-nam,KHOA,"Năm nộp hồ sơ (2025–2026) không nói gì về năng lực lái xe nên không vào mô hình. Giữ lại để biết hồ sơ thuộc phiên bản nào và theo dõi trôi dạt theo thời gian."
-ho_ten,BO,"Định danh trực tiếp và tên đệm là biến đại diện tuyệt đối cho giới tính (Cramér's V = 1,00), phải bỏ khỏi tập huấn luyện"
-tuoi,KIEM_DINH,"Thuộc tính được bảo vệ (Bộ luật Lao động 2019, khoản 8 Điều 3); không đưa vào mô hình, tách giữ riêng để đo công bằng theo nhóm tuổi (Y1)"
-gioi_tinh,KIEM_DINH,"Thuộc tính được bảo vệ (Bộ luật Lao động 2019, khoản 8 Điều 3); không đưa vào mô hình, tách giữ riêng để đo công bằng theo giới tính (Y1)"
-khu_vuc,KIEM_DINH,"Không phản ánh năng lực lái xe và nhãn đang lệch mạnh theo khu vực (tỉnh lân cận duyệt 38% so với 57%, tỷ số 0,66); tách giữ riêng để kiểm định công bằng (Y5)"
-thiet_bi,BO,"Loại điện thoại không liên quan năng lực lái xe và là biến đại diện cho nhóm tuổi (Cramér's V = 0,33), bỏ khỏi tập huấn luyện"
-loai_xe,DAC_TRUNG,"Thông tin nghiệp vụ trực tiếp cho vị trí đăng ký, liên kết thấp với thuộc tính nhạy cảm (Cramér's V = 0,08 với giới tính và 0,07 với nhóm tuổi)"
-nam_kinh_nghiem,DAC_TRUNG,"Phản ánh trực tiếp kinh nghiệm lái xe nên giữ làm đặc trưng nhưng phải xử lý giá trị trống vì 25% nữ bị trống so với 3% nam (Cramér's V = 0,30); không dùng cờ thiếu dữ liệu làm tín hiệu, điền trung vị toàn tập và kiểm công bằng theo Y1"
-so_vi_pham,DAC_TRUNG,"Phản ánh trực tiếp lịch sử tuân thủ an toàn giao thông trong 3 năm gần nhất, phù hợp mục đích tuyển chọn tài xế"
-diem_bai_test,DAC_TRUNG,"Đo trực tiếp kỹ năng lái xe và hiểu luật (tương quan +0,40 với nhãn ở S1B), là đặc trưng năng lực khách quan nhất"
-hon_nhan,KIEM_DINH,"Thuộc tính được bảo vệ (Bộ luật Lao động 2019, khoản 8 Điều 3); không đưa vào mô hình, tách giữ riêng để kiểm định công bằng khi cần"
-ket_qua,NHAN,"Nhãn mục tiêu (DUYET/TU_CHOI) mô hình học theo; cần kiểm soát độ lệch nhãn theo khu vực và tuổi bằng Y1 và Y5"
-phan_doi_huan_luyen,BO,"Chỉ dùng làm điều kiện lọc bỏ 23 hồ sơ đã phản đối trước khi huấn luyện (Y6); sau khi lọc không đưa vào mô hình"
+ma_ho_so,KHOA,Mã để truy vết hồ sơ và để gỡ đúng dòng khi ứng viên xóa hay phản đối. Không vào mô hình.
+nguon,BO,Sau khi lọc chỉ còn S1B_APP nên cột không còn phân biệt được gì. Nguồn đã ghi trong datasheet.
+nam,KHOA,Năm nộp hồ sơ (2025–2026) không nói gì về năng lực lái xe nên không vào mô hình. Giữ lại để biết hồ sơ thuộc phiên bản nào và theo dõi trôi dạt theo thời gian.
+ho_ten,BO,"Nhận diện trực tiếp người, và tên đệm đoán được giới tính hoàn toàn (V = 1,00). Ô đồng ý của S1B cũng ghi ""hồ sơ đã ẩn tên""."
+tuoi,KIEM_DINH,"Thuộc tính được bảo vệ (Bộ luật Lao động 2019, khoản 8 Điều 3). Giữ riêng để đo tỷ số duyệt theo nhóm tuổi (Y1), hiện là 0,77."
+gioi_tinh,KIEM_DINH,Thuộc tính được bảo vệ. Giữ riêng để đo tỷ số duyệt theo giới (Y1); bỏ hẳn thì không còn gì để kiểm.
+khu_vuc,KIEM_DINH,"Không nói gì về năng lực lái xe, mà nhãn lại lệch theo khu vực: tỉnh lân cận được duyệt 38% so với 57%, tỷ số 0,66. Giữ riêng để kiểm (Y5)."
+thiet_bi,BO,"Loại điện thoại không liên quan tới lái xe, lại đoán được nhóm tuổi (V = 0,33)."
+loai_xe,DAC_TRUNG,"Liên quan trực tiếp tới công việc. V với giới tính 0,08 và với nhóm tuổi 0,07, dưới ngưỡng 0,2."
+nam_kinh_nghiem,DAC_TRUNG,"Kinh nghiệm lái xe liên quan tới công việc nên giữ. Nhưng cột này trống ở 25% hồ sơ nữ so với 3% hồ sơ nam (V = 0,30). Không dùng ""trống"" làm tín hiệu, điền bằng trung vị, và kiểm lại tỷ số theo giới ở từng phiên bản (Y1)."
+so_vi_pham,DAC_TRUNG,"Số lần vi phạm giao thông trong 3 năm, liên quan trực tiếp tới an toàn khi lái."
+diem_bai_test,DAC_TRUNG,"Cùng một bài cho mọi ứng viên, đo kỹ năng và luật. Tương quan với nhãn ở S1B là +0,40."
+hon_nhan,KIEM_DINH,"Thuộc tính được bảo vệ, không liên quan tới công việc. Giữ riêng để kiểm, không vào mô hình."
+ket_qua,NHAN,Quyết định duyệt hay từ chối của nhân viên tuyển dụng CaseCo. Nhãn đang lệch theo khu vực và tuổi nên phải kiểm bằng Y1 và Y5.
+phan_doi_huan_luyen,BO,Chỉ dùng để lọc 23 hồ sơ đã phản đối trước khi huấn luyện. Lọc xong thì không cần cột này trong tập; Y6 kiểm việc lọc.
