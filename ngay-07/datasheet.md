@@ -34,7 +34,7 @@
 
 ## 7. Bảo trì
 - Ai là owner của tập dữ liệu? Bao lâu cập nhật một lần? Owner là **Trưởng phòng Tuyển dụng tài xế** (Data Engineering là custodian vận hành kỹ thuật). Tập dữ liệu được cập nhật và lập lại phiên bản datasheet **hằng quý** hoặc trước mỗi đợt huấn luyện lại mô hình.
-- Khi ứng viên yêu cầu xóa hay phản đối, dữ liệu và mô hình được xử lý thế nào? Chăm sóc khách hàng tiếp nhận và xác minh theo quy trình Ngày 6 (phản hồi trong 2 ngày làm việc, xử lý phản đối trong 15 ngày và xóa trong 20 ngày theo NĐ 356/2025 Điều 5): custodian loại hồ sơ khỏi tập huấn luyện ở bản trích xuất kế tiếp ngay lập tức (đảm bảo Y6 = 0 hồ sơ phản đối) và đưa vào đợt huấn luyện lại tiếp theo để loại ảnh hưởng khỏi phiên bản mô hình mới, lưu biên bản tại Hội đồng dữ liệu.
+- Khi ứng viên yêu cầu xóa hay phản đối, dữ liệu và mô hình được xử lý thế nào? Làm theo quy trình yêu cầu của chủ thể ở Ngày 6: phản hồi trong 2 ngày làm việc, thực hiện phản đối trong 15 ngày (Nghị định 356/2025 Điều 5). Hạn xóa thì theo máy tính ở Ngày 6, là 30 ngày khi có bên xử lý cùng làm. Hồ sơ bị gỡ khỏi tập ngay ở lần trích xuất kế tiếp, Y6 kiểm con số này phải bằng 0 ở mỗi phiên bản. Lần huấn luyện lại tiếp theo không còn hồ sơ đó. Có phải huấn luyện lại ngay hay không thì nhóm chưa chắc, đã ghi thành câu hỏi cho Pháp chế.
 
 **Kết luận:** DUNG_CO_DIEU_KIEN
 

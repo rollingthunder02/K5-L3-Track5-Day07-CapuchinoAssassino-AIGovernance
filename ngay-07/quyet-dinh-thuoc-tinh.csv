@@ -1,7 +1,7 @@
 cot,quyet_dinh,ly_do
 ma_ho_so,KHOA,"Mã định danh hồ sơ, giữ riêng để truy vết nguồn gốc và xử lý yêu cầu xóa hoặc phản đối, không đưa vào mô hình"
 nguon,BO,"Sau khi lọc chỉ còn duy nhất nguồn S1B_APP nên cột không còn giá trị phân biệt; thông tin nguồn lưu trong datasheet"
-nam,BO,"Năm nộp hồ sơ (2025–2026) chỉ dùng theo dõi phiên bản và trôi dạt theo thời gian, không phải đặc trưng năng lực lái xe"
+nam,KHOA,"Năm nộp hồ sơ (2025–2026) không nói gì về năng lực lái xe nên không vào mô hình. Giữ lại để biết hồ sơ thuộc phiên bản nào và theo dõi trôi dạt theo thời gian."
 ho_ten,BO,"Định danh trực tiếp và tên đệm là biến đại diện tuyệt đối cho giới tính (Cramér's V = 1,00), phải bỏ khỏi tập huấn luyện"
 tuoi,KIEM_DINH,"Thuộc tính được bảo vệ (Bộ luật Lao động 2019, khoản 8 Điều 3); không đưa vào mô hình, tách giữ riêng để đo công bằng theo nhóm tuổi (Y1)"
 gioi_tinh,KIEM_DINH,"Thuộc tính được bảo vệ (Bộ luật Lao động 2019, khoản 8 Điều 3); không đưa vào mô hình, tách giữ riêng để đo công bằng theo giới tính (Y1)"

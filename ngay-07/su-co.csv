@@ -4,4 +4,4 @@ S2,CONG_BANG;TRACH_NHIEM,DINH_HINH,"Rà soát pháp lý chống phân biệt đ�
 S3,AN_NINH;BEN_VUNG,XAY_DUNG,"Lọc nội dung đầu vào và đầu ra, không cho mô hình tự học trực tiếp từ người dùng chưa kiểm duyệt và có cơ chế tắt khẩn cấp",OBSCENE_CONTENT;INFO_SECURITY,TRUNG_BINH
 S4,BEN_VUNG;TRACH_NHIEM,KIEM_DINH,"Kiểm định tình huống biên người qua đường ngoài vạch trước khi chạy thử và cấm tắt phanh khẩn cấp độc lập",RMF_SAFE;RMF_VALID_RELIABLE,CAO
 S5,AO_GIAC;TRACH_NHIEM,KIEM_DINH,"Ràng buộc câu trả lời chatbot vào văn bản chính sách chính thức có dẫn nguồn, kiểm định tình huống nhạy cảm và chỉ định owner chịu trách nhiệm pháp lý",CONFABULATION,TRUNG_BINH
-S6,RIENG_TU,DU_LIEU,"Xác minh cơ sở pháp lý và sự đồng ý của chủ thể dữ liệu trước khi thu thập ảnh khuôn mặt, kèm đánh giá tác động bảo vệ dữ liệu cá nhân (DPIA)",RMF_PRIVACY,CAO
+S6,RIENG_TU,DU_LIEU,"Xác minh cơ sở pháp lý và sự đồng ý của chủ thể dữ liệu trước khi thu thập ảnh khuôn mặt, kèm đánh giá tác động bảo vệ dữ liệu cá nhân (DPIA)",RMF_PRIVACY,THAP
